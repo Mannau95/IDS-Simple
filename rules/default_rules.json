@@ -1,0 +1,10 @@
+{
+    "syn_flood": {
+        "enabled": true,
+        "threshold": 5
+         
+    },
+    "suspicious_ports": {
+        "ports": [23, 4444, 31337] 
+    }
+}
