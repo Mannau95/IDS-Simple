@@ -4,7 +4,7 @@ A lightweight Intrusion Detection System written in Python using Scapy for netwo
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![Scapy](https://img.shields.io/badge/Scapy-2.4%2B-orange)
-![License](https://img.shields.io/badge/License-MIT-green)
+LICENSE
 
 ## ✨ Features
 
